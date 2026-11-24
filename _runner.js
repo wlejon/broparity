@@ -134,6 +134,11 @@ const dump = {
   elements
 };
 
-const fs = require("fs");
-fs.writeFileSync(OUT_JSON, JSON.stringify(dump, null, 2));
+const json = JSON.stringify(dump, null, 2);
+if (typeof writeFile === "function") {
+  writeFile(OUT_JSON, json);
+} else {
+  const fs = require("fs");
+  fs.writeFileSync(OUT_JSON, json);
+}
 screenshot(OUT_PNG);
