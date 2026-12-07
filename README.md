@@ -60,11 +60,16 @@ cases/<category>/<case>/index.html       # the test page (no JS, no UA sniffing)
 cases/<category>/<case>/bro.json         # bro app manifest
 drivers/bro.mjs                          # bro-headless driver
 drivers/chromium.mjs                     # Playwright Chromium driver
+diff/crop.mjs                            # content-bounds cropping
 diff/pixels.mjs                          # pixelmatch wrapper -> diff.png + ratio
 diff/layout.mjs                          # path-aligned rect + style diff
 report/render.mjs                        # HTML report
+scoring.mjs                              # per-case, per-category, and overall scoring
+system-info.mjs                          # OS / CPU / GPU metadata collector
 run.mjs                                  # orchestrator
-_runner.js                               # script that runs INSIDE bro-headless
+scan-diffs.mjs                           # terminal diff summary for the newest run
+publish.mjs                              # gh-pages publisher
+_runner.js                               # script template that runs INSIDE bro-headless
 ```
 
 ## Layout dump schema
@@ -175,9 +180,9 @@ publisher reads to populate the landing page.
 
 ## Notes / known caveats
 
-- `bro-headless` requires a GPU by default; we use the default (GPU) mode.
-- The bro driver materializes a per-case `_runner.local.js` next to the output so
-  the output paths are baked in (bro-headless has no `process.env`).
+- `bro-headless` renders on Vulkan (GPU or Lavapipe) by default; we use the default GPU path.
+- The bro driver materializes a per-case `_runner.local.js` next to the output with
+  output paths baked in so cases run without needing `--grant env`.
 - `index.html`, `manifest.json` and `windows/`, `linux/`, `macos/` at the root of
   `main` are a committed copy of the published site from an earlier publish;
   `gh-pages` is the live one.
