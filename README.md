@@ -1,5 +1,6 @@
 # broparity
 
+[![CI](https://github.com/wlejon/broparity/actions/workflows/ci.yml/badge.svg)](https://github.com/wlejon/broparity/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Side-by-side parity comparison for the [bro](https://github.com/wlejon/bro)
@@ -48,15 +49,15 @@ of each case, for working through failures from the terminal.
 
 ## Adding a case
 
-Make `cases/<category>/<case>/index.html` (no script, no UA sniffing, nothing
-that depends on Chromium's UA stylesheet) and a `bro.json` beside it, copied
-from a neighbouring case. Keep the page small and aimed at one behaviour, so a
-mismatch points at one thing.
+Make `cases/<category>/<case>/index.html` (no script (except `<canvas>` drawing
+cases), no UA sniffing, nothing that depends on Chromium's UA stylesheet) and a
+`bro.json` beside it, copied from a neighbouring case. Keep the page small and
+aimed at one behaviour, so a mismatch points at one thing.
 
 ## Layout
 
 ```
-cases/<category>/<case>/index.html       # the test page (no JS, no UA sniffing)
+cases/<category>/<case>/index.html       # the test page (no JS (except <canvas> drawing cases), no UA sniffing)
 cases/<category>/<case>/bro.json         # bro app manifest
 drivers/bro.mjs                          # bro-headless driver
 drivers/chromium.mjs                     # Playwright Chromium driver
