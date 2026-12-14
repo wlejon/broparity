@@ -288,11 +288,11 @@ td > img { max-width: 200px; }
     <div class="sub">
       <a href="../index.html">← all cases</a>
       <span class="sep">·</span>
-      <span>8 cases</span>
+      <span>9 cases</span>
       <span class="sep">·</span>
-      <span>3 perfect</span>
+      <span>5 perfect</span>
       <span class="sep">·</span>
-      <span>5 with diffs</span>
+      <span>4 with diffs</span>
     </div>
   </header>
   <div class="toolbar">
@@ -307,14 +307,14 @@ td > img { max-width: 200px; }
       <thead><tr>
         <th>Case</th><th>Bro</th><th>Chromium</th><th>Diff</th><th>Pixels</th><th>Layout</th>
       </tr></thead>
-      <tbody><tr id="chart-dashboard" class="diff" data-name="chart-dashboard">
+      <tbody><tr id="chart-dashboard" class="ok" data-name="chart-dashboard">
       <td class="case-name">chart-dashboard</td>
       <td><img src="chart-dashboard/bro.png" loading="lazy" alt="bro"></td>
       <td><img src="chart-dashboard/chromium.png" loading="lazy" alt="chromium"></td>
       <td><img src="chart-dashboard/diff.png" loading="lazy" alt="diff"></td>
       <td class="num stat-line">
-        <span class="score mid">0.001%</span>
-        <br><span class="dim">3/480,000 px</span>
+        <span class="score good">0.000%</span>
+        <br><span class="dim">0/480,000 px</span>
         
       </td>
       <td class="num stat-line">
@@ -349,8 +349,8 @@ td > img { max-width: 200px; }
       <td><img src="icon-grid/chromium.png" loading="lazy" alt="chromium"></td>
       <td><img src="icon-grid/diff.png" loading="lazy" alt="diff"></td>
       <td class="num stat-line">
-        <span class="score mid">0.001%</span>
-        <br><span class="dim">4/480,000 px</span>
+        <span class="score mid">0.000%</span>
+        <br><span class="dim">2/480,000 px</span>
         
       </td>
       <td class="num stat-line">
@@ -397,14 +397,14 @@ td > img { max-width: 200px; }
         <span class="dim"> · P 1.000</span>
       </td>
     </tr>
-<tr id="markers" class="diff" data-name="markers">
+<tr id="markers" class="ok" data-name="markers">
       <td class="case-name">markers</td>
       <td><img src="markers/bro.png" loading="lazy" alt="bro"></td>
       <td><img src="markers/chromium.png" loading="lazy" alt="chromium"></td>
       <td><img src="markers/diff.png" loading="lazy" alt="diff"></td>
       <td class="num stat-line">
-        <span class="score mid">0.001%</span>
-        <br><span class="dim">3/480,000 px</span>
+        <span class="score good">0.000%</span>
+        <br><span class="dim">0/480,000 px</span>
         
       </td>
       <td class="num stat-line">
@@ -421,8 +421,8 @@ td > img { max-width: 200px; }
       <td><img src="pattern-mask-use/chromium.png" loading="lazy" alt="chromium"></td>
       <td><img src="pattern-mask-use/diff.png" loading="lazy" alt="diff"></td>
       <td class="num stat-line">
-        <span class="score mid">0.002%</span>
-        <br><span class="dim">4/214,400 px</span>
+        <span class="score mid">0.001%</span>
+        <br><span class="dim">3/214,400 px</span>
         
       </td>
       <td class="num stat-line">
@@ -439,16 +439,34 @@ td > img { max-width: 200px; }
       <td><img src="text-labels/chromium.png" loading="lazy" alt="chromium"></td>
       <td><img src="text-labels/diff.png" loading="lazy" alt="diff"></td>
       <td class="num stat-line">
-        <span class="score bad">0.751%</span>
-        <br><span class="dim">3,603/480,000 px</span>
+        <span class="score mid">0.278%</span>
+        <br><span class="dim">1,335/480,000 px</span>
         
       </td>
       <td class="num stat-line">
-        <span class="delta-hot">rect 14</span>
+        <span class="delta-zero">rect 0</span>
         · <span class="delta-zero">style 0</span>
         <br><span class="dim">30 elems</span>
-        <br><span class="score bad">L 0.767</span>
-        <span class="dim"> · P 0.992</span>
+        <br><span class="score good">L 1.000</span>
+        <span class="dim"> · P 0.997</span>
+      </td>
+    </tr>
+<tr id="text-rtl" class="diff" data-name="text-rtl">
+      <td class="case-name">text-rtl</td>
+      <td><img src="text-rtl/bro.png" loading="lazy" alt="bro"></td>
+      <td><img src="text-rtl/chromium.png" loading="lazy" alt="chromium"></td>
+      <td><img src="text-rtl/diff.png" loading="lazy" alt="diff"></td>
+      <td class="num stat-line">
+        <span class="score mid">0.064%</span>
+        <br><span class="dim">267/419,200 px</span>
+        
+      </td>
+      <td class="num stat-line">
+        <span class="delta-zero">rect 0</span>
+        · <span class="delta-zero">style 0</span>
+        <br><span class="dim">49 elems</span>
+        <br><span class="score good">L 1.000</span>
+        <span class="dim"> · P 0.999</span>
       </td>
     </tr></tbody>
     </table>

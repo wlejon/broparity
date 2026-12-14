@@ -1,6 +1,6 @@
 {
-  "runId": "2026-07-19T06-55-18-054Z",
-  "timestamp": "2026-07-19T06:59:16.544Z",
+  "runId": "2026-12-14T01-05-42-199Z",
+  "timestamp": "2026-12-14T01:07:58.302Z",
   "viewport": {
     "w": 800,
     "h": 600
@@ -8,19 +8,21 @@
   "system": {
     "platform": "linux",
     "platformSlug": "linux",
-    "os": "Debian GNU/Linux 12 (bookworm)",
+    "os": "Arch Linux",
     "arch": "x64",
-    "cpu": "AMD Ryzen 9 7950X3D 16-Core Processor",
+    "cpu": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S",
     "cpuCount": 32,
-    "gpus": [],
-    "nodeVersion": "v24.8.0",
-    "detectedAt": "2026-07-19T06:59:16.544Z"
+    "gpus": [
+      "Advanced Micro Devices, Inc. [AMD/ATI] Strix Halo [Radeon Graphics / Radeon 8050S Graphics / Radeon 8060S Graphics]"
+    ],
+    "nodeVersion": "v26.13.1",
+    "detectedAt": "2026-12-14T01:07:58.302Z"
   },
   "overall": {
-    "layoutScore": 0.9702304027248927,
-    "pixelScore": 0.9938145542198737,
-    "caseCount": 320,
-    "categoryCount": 36
+    "layoutScore": 0.9638200262910114,
+    "pixelScore": 0.9939810369174576,
+    "caseCount": 328,
+    "categoryCount": 37
   },
   "categories": [
     {
@@ -48,7 +50,7 @@
       "name": "backgrounds",
       "n": 11,
       "layoutScore": 1,
-      "pixelScore": 0.9963583645735707,
+      "pixelScore": 0.9963677366447985,
       "errors": 0
     },
     {
@@ -73,6 +75,13 @@
       "errors": 0
     },
     {
+      "name": "canvas",
+      "n": 3,
+      "layoutScore": 0.7946693320006664,
+      "pixelScore": 0.9869825435203096,
+      "errors": 0
+    },
+    {
       "name": "columns",
       "n": 8,
       "layoutScore": 1,
@@ -83,14 +92,14 @@
       "name": "dashboard",
       "n": 3,
       "layoutScore": 1,
-      "pixelScore": 0.9999881944444445,
+      "pixelScore": 0.9999888888888888,
       "errors": 0
     },
     {
       "name": "display-types",
       "n": 13,
       "layoutScore": 0.9027629233511587,
-      "pixelScore": 0.9946080695265155,
+      "pixelScore": 0.9889439175907153,
       "errors": 0
     },
     {
@@ -104,21 +113,21 @@
       "name": "effects",
       "n": 9,
       "layoutScore": 0.9703703703703704,
-      "pixelScore": 0.9987198624846686,
+      "pixelScore": 0.9987580000074373,
       "errors": 0
     },
     {
       "name": "elements",
       "n": 8,
       "layoutScore": 0.8737373737373737,
-      "pixelScore": 0.9713265014648079,
+      "pixelScore": 0.9714296214011231,
       "errors": 0
     },
     {
       "name": "flex",
       "n": 19,
       "layoutScore": 1,
-      "pixelScore": 0.9996591741868038,
+      "pixelScore": 0.999831142929652,
       "errors": 0
     },
     {
@@ -131,36 +140,36 @@
     {
       "name": "fonts",
       "n": 9,
-      "layoutScore": 0.8776303568645785,
-      "pixelScore": 0.9936083808352001,
+      "layoutScore": 0.8642970235312452,
+      "pixelScore": 0.9918406571847349,
       "errors": 0
     },
     {
       "name": "forms",
       "n": 10,
       "layoutScore": 0.8168181818181818,
-      "pixelScore": 0.9875304510877724,
+      "pixelScore": 0.9875732391751635,
       "errors": 0
     },
     {
       "name": "game-ui",
       "n": 15,
-      "layoutScore": 1,
-      "pixelScore": 0.9998276388888889,
+      "layoutScore": 0.9749549549549549,
+      "pixelScore": 0.9984977777777778,
       "errors": 0
     },
     {
       "name": "gencontent",
       "n": 8,
       "layoutScore": 1,
-      "pixelScore": 0.9919087797391626,
+      "pixelScore": 0.9920131473334328,
       "errors": 0
     },
     {
       "name": "grid",
       "n": 13,
       "layoutScore": 1,
-      "pixelScore": 0.9994276592401957,
+      "pixelScore": 0.9994213094579025,
       "errors": 0
     },
     {
@@ -174,42 +183,42 @@
       "name": "lists",
       "n": 10,
       "layoutScore": 0.9554648248528297,
-      "pixelScore": 0.9962756066452968,
+      "pixelScore": 0.9961030641908148,
       "errors": 0
     },
     {
       "name": "media",
       "n": 3,
       "layoutScore": 1,
-      "pixelScore": 0.9759534722222222,
+      "pixelScore": 0.9997243055555556,
       "errors": 0
     },
     {
       "name": "overflow",
       "n": 7,
       "layoutScore": 1,
-      "pixelScore": 0.9985345160791589,
+      "pixelScore": 0.9986791556657628,
       "errors": 0
     },
     {
       "name": "position",
       "n": 18,
       "layoutScore": 1,
-      "pixelScore": 0.9998275293277504,
+      "pixelScore": 0.9997951229242498,
       "errors": 0
     },
     {
       "name": "pricing",
       "n": 3,
       "layoutScore": 1,
-      "pixelScore": 0.9962756944444444,
+      "pixelScore": 0.9962729166666667,
       "errors": 0
     },
     {
       "name": "rtl",
-      "n": 6,
-      "layoutScore": 1,
-      "pixelScore": 0.9992566872427983,
+      "n": 10,
+      "layoutScore": 0.9475888543823328,
+      "pixelScore": 0.9938483533083868,
       "errors": 0
     },
     {
@@ -223,7 +232,7 @@
       "name": "shop",
       "n": 3,
       "layoutScore": 1,
-      "pixelScore": 0.9999833333333333,
+      "pixelScore": 0.9999805555555555,
       "errors": 0
     },
     {
@@ -235,9 +244,9 @@
     },
     {
       "name": "svg",
-      "n": 8,
-      "layoutScore": 0.9708333333333333,
-      "pixelScore": 0.999056782493781,
+      "n": 9,
+      "layoutScore": 1,
+      "pixelScore": 0.9996181848127894,
       "errors": 0
     },
     {
@@ -251,7 +260,7 @@
       "name": "text",
       "n": 8,
       "layoutScore": 0.9083333333333333,
-      "pixelScore": 0.9562399134248288,
+      "pixelScore": 0.9561999790961395,
       "errors": 0
     },
     {
@@ -265,14 +274,14 @@
       "name": "typography",
       "n": 12,
       "layoutScore": 0.8896390681876615,
-      "pixelScore": 0.9562117931659384,
+      "pixelScore": 0.9586812622107224,
       "errors": 0
     },
     {
       "name": "values",
       "n": 8,
       "layoutScore": 0.900457702020202,
-      "pixelScore": 0.9985144193515927,
+      "pixelScore": 0.9985163563350639,
       "errors": 0
     }
   ]

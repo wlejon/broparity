@@ -1,7 +1,7 @@
 {
   "summary": {
     "totalElements": 25,
-    "rectMismatches": 16,
+    "rectMismatches": 22,
     "styleMismatches": 18,
     "geomEpsilon": 1,
     "styleEpsilon": 0.5
@@ -15,15 +15,15 @@
         "dx": 0,
         "dy": 0,
         "dw": 0,
-        "dh": 1
+        "dh": 13
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 0,
           "y": 3,
           "w": 800,
-          "h": 255
+          "h": 267
         }
       },
       "chromium": {
@@ -36,7 +36,7 @@
       },
       "styleDeltas": {
         "height": [
-          "255px",
+          "267px",
           "254px"
         ]
       },
@@ -245,15 +245,15 @@
         "dx": 0,
         "dy": 0,
         "dw": 0,
-        "dh": 1
+        "dh": 4
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
           "y": 67,
           "w": 784,
-          "h": 19
+          "h": 22
         }
       },
       "chromium": {
@@ -266,7 +266,7 @@
       },
       "styleDeltas": {
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -279,16 +279,16 @@
       "rectDelta": {
         "dx": 0,
         "dy": 0,
-        "dw": 28.687000000000012,
-        "dh": 1
+        "dw": 16.36700000000002,
+        "dh": 4
       },
       "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
           "y": 67,
-          "w": 202,
-          "h": 19
+          "w": 189.68,
+          "h": 22
         }
       },
       "chromium": {
@@ -301,11 +301,11 @@
       },
       "styleDeltas": {
         "width": [
-          "202px",
+          "189.68px",
           "173.312px"
         ],
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -317,17 +317,17 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 1,
+        "dy": 4,
         "dw": 0,
-        "dh": 1
+        "dh": 4
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 89,
+          "y": 92,
           "w": 784,
-          "h": 19
+          "h": 22
         }
       },
       "chromium": {
@@ -340,7 +340,7 @@
       },
       "styleDeltas": {
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -352,17 +352,17 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 1,
-        "dw": 28.687000000000012,
-        "dh": 1
+        "dy": 4,
+        "dw": 16.36700000000002,
+        "dh": 4
       },
       "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 89,
-          "w": 202,
-          "h": 19
+          "y": 92,
+          "w": 189.68,
+          "h": 22
         }
       },
       "chromium": {
@@ -375,11 +375,11 @@
       },
       "styleDeltas": {
         "width": [
-          "202px",
+          "189.68px",
           "173.312px"
         ],
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -391,17 +391,17 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 2,
+        "dy": 8,
         "dw": 0,
-        "dh": 1
+        "dh": 4
       },
       "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 111,
+          "y": 117,
           "w": 784,
-          "h": 19
+          "h": 22
         }
       },
       "chromium": {
@@ -414,7 +414,7 @@
       },
       "styleDeltas": {
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -426,17 +426,17 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 2,
-        "dw": 28.687000000000012,
-        "dh": 1
+        "dy": 8,
+        "dw": 16.36700000000002,
+        "dh": 4
       },
       "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 111,
-          "w": 202,
-          "h": 19
+          "y": 117,
+          "w": 189.68,
+          "h": 22
         }
       },
       "chromium": {
@@ -449,11 +449,11 @@
       },
       "styleDeltas": {
         "width": [
-          "202px",
+          "189.68px",
           "173.312px"
         ],
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -465,17 +465,17 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 3,
+        "dy": 12,
         "dw": 0,
-        "dh": 1
+        "dh": 4
       },
       "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 133,
+          "y": 142,
           "w": 784,
-          "h": 19
+          "h": 22
         }
       },
       "chromium": {
@@ -488,7 +488,7 @@
       },
       "styleDeltas": {
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -500,17 +500,17 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 3,
-        "dw": 28.687000000000012,
-        "dh": 1
+        "dy": 12,
+        "dw": 16.36700000000002,
+        "dh": 4
       },
       "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 133,
-          "w": 202,
-          "h": 19
+          "y": 142,
+          "w": 189.68,
+          "h": 22
         }
       },
       "chromium": {
@@ -523,11 +523,11 @@
       },
       "styleDeltas": {
         "width": [
-          "202px",
+          "189.68px",
           "173.312px"
         ],
         "height": [
-          "19px",
+          "22px",
           "18px"
         ]
       },
@@ -539,7 +539,7 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 4,
+        "dy": 16,
         "dw": 0,
         "dh": 0
       },
@@ -547,7 +547,7 @@
       "bro": {
         "rect": {
           "x": 8,
-          "y": 155,
+          "y": 167,
           "w": 784,
           "h": 18
         }
@@ -569,7 +569,7 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 4,
+        "dy": 16,
         "dw": 2.687000000000012,
         "dh": 0
       },
@@ -577,7 +577,7 @@
       "bro": {
         "rect": {
           "x": 8,
-          "y": 155,
+          "y": 167,
           "w": 185,
           "h": 18
         }
@@ -604,7 +604,7 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 4,
+        "dy": 16,
         "dw": 0,
         "dh": 0
       },
@@ -612,7 +612,7 @@
       "bro": {
         "rect": {
           "x": 8,
-          "y": 176,
+          "y": 188,
           "w": 784,
           "h": 18
         }
@@ -634,7 +634,7 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 4,
+        "dy": 16,
         "dw": -2.312999999999988,
         "dh": 0
       },
@@ -642,7 +642,7 @@
       "bro": {
         "rect": {
           "x": 8,
-          "y": 176,
+          "y": 188,
           "w": 171,
           "h": 18
         }
@@ -669,7 +669,7 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 4,
+        "dy": 16,
         "dw": 0,
         "dh": -3
       },
@@ -677,7 +677,7 @@
       "bro": {
         "rect": {
           "x": 8,
-          "y": 197,
+          "y": 209,
           "w": 784,
           "h": 19
         }
@@ -704,7 +704,7 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 5,
+        "dy": 17,
         "dw": 9.187000000000012,
         "dh": -4
       },
@@ -712,7 +712,7 @@
       "bro": {
         "rect": {
           "x": 8,
-          "y": 198,
+          "y": 210,
           "w": 230,
           "h": 18
         }
@@ -743,15 +743,15 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 1,
+        "dy": 13,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 219,
+          "y": 231,
           "w": 784,
           "h": 18
         }
@@ -773,15 +773,15 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 1,
+        "dy": 13,
         "dw": -0.953000000000003,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 219,
+          "y": 231,
           "w": 192,
           "h": 18
         }
@@ -808,15 +808,15 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 1,
+        "dy": 13,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 8,
-          "y": 240,
+          "y": 252,
           "w": 784,
           "h": 18
         }
@@ -838,7 +838,7 @@
       "id": "",
       "rectDelta": {
         "dx": 0,
-        "dy": 1,
+        "dy": 13,
         "dw": 2.687000000000012,
         "dh": 0
       },
@@ -846,7 +846,7 @@
       "bro": {
         "rect": {
           "x": 8,
-          "y": 240,
+          "y": 252,
           "w": 185,
           "h": 18
         }
