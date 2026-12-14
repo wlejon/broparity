@@ -2,12 +2,12 @@
 // then screenshots to BROPARITY_OUT_PNG. Output paths come from env (we inline them
 // per-invocation via -e since bro-headless does not expose process.env directly).
 //
-// Configuration: the orchestrator overwrites this file's /Users/j/projects/broparity/out/2026-07-12T12-05-03-351Z/gencontent/before-block-box/bro.layout.json / /Users/j/projects/broparity/out/2026-07-12T12-05-03-351Z/gencontent/before-block-box/bro.png
+// Configuration: the orchestrator overwrites this file's /Users/j/projects/broparity/out/2026-12-14T01-54-03-338Z/gencontent/before-block-box/bro.layout.json / /Users/j/projects/broparity/out/2026-12-14T01-54-03-338Z/gencontent/before-block-box/bro.png
 // placeholders before each run, OR passes a tiny bootstrap via -e. We use the
 // placeholder approach for simplicity.
 
-const OUT_JSON = "/Users/j/projects/broparity/out/2026-07-12T12-05-03-351Z/gencontent/before-block-box/bro.layout.json";
-const OUT_PNG = "/Users/j/projects/broparity/out/2026-07-12T12-05-03-351Z/gencontent/before-block-box/bro.png";
+const OUT_JSON = "/Users/j/projects/broparity/out/2026-12-14T01-54-03-338Z/gencontent/before-block-box/bro.layout.json";
+const OUT_PNG = "/Users/j/projects/broparity/out/2026-12-14T01-54-03-338Z/gencontent/before-block-box/bro.png";
 
 const STYLE_PROPS = [
   "display", "position",
@@ -134,6 +134,11 @@ const dump = {
   elements
 };
 
-const fs = require("fs");
-fs.writeFileSync(OUT_JSON, JSON.stringify(dump, null, 2));
+const json = JSON.stringify(dump, null, 2);
+if (typeof writeFile === "function") {
+  writeFile(OUT_JSON, json);
+} else {
+  const fs = require("fs");
+  fs.writeFileSync(OUT_JSON, json);
+}
 screenshot(OUT_PNG);

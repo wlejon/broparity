@@ -1,6 +1,6 @@
 {
-  "runId": "2026-07-12T12-05-03-351Z",
-  "timestamp": "2026-07-12T12:07:42.614Z",
+  "runId": "2026-12-14T01-54-03-338Z",
+  "timestamp": "2026-12-14T01:57:02.799Z",
   "viewport": {
     "w": 800,
     "h": 600
@@ -8,21 +8,21 @@
   "system": {
     "platform": "darwin",
     "platformSlug": "macos",
-    "os": "macOS 15.6",
+    "os": "macOS 26.7.3",
     "arch": "arm64",
     "cpu": "Apple M2 Pro",
     "cpuCount": 12,
     "gpus": [
       "Apple M2 Pro"
     ],
-    "nodeVersion": "v22.8.0",
-    "detectedAt": "2026-07-12T12:07:42.614Z"
+    "nodeVersion": "v22.24.0",
+    "detectedAt": "2026-12-14T01:57:02.799Z"
   },
   "overall": {
-    "layoutScore": 0.9855516409334784,
-    "pixelScore": 0.9953111140484692,
-    "caseCount": 320,
-    "categoryCount": 36
+    "layoutScore": 0.9869975913695067,
+    "pixelScore": 0.9963537846337278,
+    "caseCount": 328,
+    "categoryCount": 37
   },
   "categories": [
     {
@@ -57,7 +57,7 @@
       "name": "blog",
       "n": 3,
       "layoutScore": 1,
-      "pixelScore": 0.9999861111111111,
+      "pixelScore": 0.9999888888888888,
       "errors": 0
     },
     {
@@ -72,6 +72,13 @@
       "n": 10,
       "layoutScore": 1,
       "pixelScore": 1,
+      "errors": 0
+    },
+    {
+      "name": "canvas",
+      "n": 3,
+      "layoutScore": 0.9891304347826088,
+      "pixelScore": 0.9804135503975929,
       "errors": 0
     },
     {
@@ -92,7 +99,7 @@
       "name": "display-types",
       "n": 13,
       "layoutScore": 0.9666666666666667,
-      "pixelScore": 0.9973708773334669,
+      "pixelScore": 0.9922480834378049,
       "errors": 0
     },
     {
@@ -113,14 +120,14 @@
       "name": "elements",
       "n": 8,
       "layoutScore": 0.8875,
-      "pixelScore": 0.9746579370913381,
+      "pixelScore": 0.9794596197743185,
       "errors": 0
     },
     {
       "name": "flex",
       "n": 19,
       "layoutScore": 1,
-      "pixelScore": 0.9998710424845652,
+      "pixelScore": 0.9998923552361411,
       "errors": 0
     },
     {
@@ -133,36 +140,36 @@
     {
       "name": "fonts",
       "n": 9,
-      "layoutScore": 0.9082002493376967,
-      "pixelScore": 0.9955122586641738,
+      "layoutScore": 0.9540000000000001,
+      "pixelScore": 0.9955036762105044,
       "errors": 0
     },
     {
       "name": "forms",
       "n": 10,
       "layoutScore": 0.8421212121212122,
-      "pixelScore": 0.9874780254643319,
+      "pixelScore": 0.9876827492126445,
       "errors": 0
     },
     {
       "name": "game-ui",
       "n": 15,
-      "layoutScore": 1,
-      "pixelScore": 0.9998245833333333,
+      "layoutScore": 0.9749549549549549,
+      "pixelScore": 0.998492638888889,
       "errors": 0
     },
     {
       "name": "gencontent",
       "n": 8,
-      "layoutScore": 0.9708333333333333,
-      "pixelScore": 0.986608665423283,
+      "layoutScore": 1,
+      "pixelScore": 0.9895350601348041,
       "errors": 0
     },
     {
       "name": "grid",
       "n": 13,
       "layoutScore": 1,
-      "pixelScore": 0.9996118029266979,
+      "pixelScore": 0.999836280355513,
       "errors": 0
     },
     {
@@ -176,42 +183,42 @@
       "name": "lists",
       "n": 10,
       "layoutScore": 1,
-      "pixelScore": 0.9977006256775308,
+      "pixelScore": 0.9976703166789314,
       "errors": 0
     },
     {
       "name": "media",
       "n": 3,
       "layoutScore": 1,
-      "pixelScore": 0.9757409722222222,
+      "pixelScore": 0.9997229166666667,
       "errors": 0
     },
     {
       "name": "overflow",
       "n": 7,
       "layoutScore": 1,
-      "pixelScore": 0.9987556045145329,
+      "pixelScore": 0.9995428306812235,
       "errors": 0
     },
     {
       "name": "position",
       "n": 18,
       "layoutScore": 1,
-      "pixelScore": 0.999838324330518,
+      "pixelScore": 0.9998949325834473,
       "errors": 0
     },
     {
       "name": "pricing",
       "n": 3,
       "layoutScore": 1,
-      "pixelScore": 0.9962805555555555,
+      "pixelScore": 0.9962763888888889,
       "errors": 0
     },
     {
       "name": "rtl",
-      "n": 6,
+      "n": 10,
       "layoutScore": 1,
-      "pixelScore": 0.9992566872427983,
+      "pixelScore": 0.9959685891950592,
       "errors": 0
     },
     {
@@ -237,9 +244,9 @@
     },
     {
       "name": "svg",
-      "n": 8,
+      "n": 9,
       "layoutScore": 1,
-      "pixelScore": 0.9996531366604476,
+      "pixelScore": 0.9996175234408956,
       "errors": 0
     },
     {
@@ -253,7 +260,7 @@
       "name": "text",
       "n": 8,
       "layoutScore": 0.9625,
-      "pixelScore": 0.9744918965064964,
+      "pixelScore": 0.9896739969407357,
       "errors": 0
     },
     {
@@ -267,14 +274,14 @@
       "name": "typography",
       "n": 12,
       "layoutScore": 0.9981884057971014,
-      "pixelScore": 0.9769521056392071,
+      "pixelScore": 0.9920110137233222,
       "errors": 0
     },
     {
       "name": "values",
       "n": 8,
       "layoutScore": 0.9438492063492063,
-      "pixelScore": 0.9979104733801677,
+      "pixelScore": 0.9979601999285431,
       "errors": 0
     }
   ]

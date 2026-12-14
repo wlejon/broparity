@@ -1,8 +1,8 @@
 {
   "summary": {
     "totalElements": 37,
-    "rectMismatches": 0,
-    "styleMismatches": 0,
+    "rectMismatches": 19,
+    "styleMismatches": 11,
     "geomEpsilon": 1,
     "styleEpsilon": 0.5
   },
@@ -492,17 +492,17 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 36,
         "dy": 0,
-        "dw": 0,
+        "dw": -72,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 164,
+          "x": 200,
           "y": 510,
-          "w": 472,
+          "w": 400,
           "h": 66
         }
       },
@@ -514,25 +514,30 @@
           "h": 66
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "386px",
+          "458px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 36,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 171,
+          "x": 207,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -544,23 +549,28 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 36,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 181,
+          "x": 217,
           "y": 527,
           "w": 32,
           "h": 32
@@ -582,15 +592,15 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 27,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 205,
+          "x": 232,
           "y": 557,
           "w": 14,
           "h": 8
@@ -612,17 +622,17 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 27,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 229,
+          "x": 256,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -634,23 +644,28 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 27,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 239,
+          "x": 266,
           "y": 527,
           "w": 32,
           "h": 32
@@ -672,17 +687,17 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 27,
         "dy": -0.013000000000033651,
-        "dw": 0,
+        "dw": -9,
         "dh": 0.012000000000000455
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 231,
+          "x": 258,
           "y": 547.8,
-          "w": 48,
+          "w": 39,
           "h": 19.2
         }
       },
@@ -694,25 +709,30 @@
           "h": 19.188
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(3)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 18,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 287,
+          "x": 305,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -724,23 +744,28 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 18,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 297,
+          "x": 315,
           "y": 527,
           "w": 32,
           "h": 32
@@ -762,17 +787,17 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 9,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 345,
+          "x": 354,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -784,23 +809,28 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": 9,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 355,
+          "x": 364,
           "y": 527,
           "w": 32,
           "h": 32
@@ -854,15 +884,15 @@
       "rectDelta": {
         "dx": 0,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
           "x": 403,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -874,8 +904,13 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)",
@@ -912,17 +947,17 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": -9,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 461,
+          "x": 452,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -934,23 +969,28 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(6)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": -9,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 471,
+          "x": 462,
           "y": 527,
           "w": 32,
           "h": 32
@@ -972,17 +1012,17 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": -9,
         "dy": -0.009000000000014552,
-        "dw": 0,
+        "dw": -9,
         "dh": 0.009000000000000341
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 463,
+          "x": 454,
           "y": 528.6,
-          "w": 48,
+          "w": 39,
           "h": 38.4
         }
       },
@@ -994,25 +1034,30 @@
           "h": 38.391
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(7)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": -18,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 519,
+          "x": 501,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -1024,23 +1069,28 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": -18,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 529,
+          "x": 511,
           "y": 527,
           "w": 32,
           "h": 32
@@ -1062,17 +1112,17 @@
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": -27,
         "dy": 0,
-        "dw": 0,
+        "dw": -9,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 577,
+          "x": 550,
           "y": 517,
-          "w": 52,
+          "w": 43,
           "h": 52
         }
       },
@@ -1084,23 +1134,28 @@
           "h": 52
         }
       },
-      "styleDeltas": {},
-      "styleMismatch": false
+      "styleDeltas": {
+        "width": [
+          "39px",
+          "48px"
+        ]
+      },
+      "styleMismatch": true
     },
     {
       "path": "body>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(8)>div:nth-of-type(1)",
       "tag": "div",
       "id": "",
       "rectDelta": {
-        "dx": 0,
+        "dx": -27,
         "dy": 0,
         "dw": 0,
         "dh": 0
       },
-      "rectMismatch": false,
+      "rectMismatch": true,
       "bro": {
         "rect": {
-          "x": 587,
+          "x": 560,
           "y": 527,
           "w": 32,
           "h": 32
