@@ -6,7 +6,7 @@ Guidance for agents working in **broparity**: the side-by-side HTML/CSS conforma
 
 | Path | Contents |
 |---|---|
-| `cases/<category>/<case>/` | UA-neutral test pages (`index.html` + `bro.json`, optional `paint-order.fail`) — 328 cases across 37 categories |
+| `cases/<category>/<case>/` | UA-neutral test pages (`index.html` + `bro.json`, optional `paint-order.fail`); 328 cases across 37 categories |
 | `drivers/bro.mjs` | Runs `bro-headless` against a case using a materialized `_runner.local.js` |
 | `drivers/chromium.mjs` | Runs Playwright Chromium against the same case |
 | `_runner.js` | Template script executed inside `bro-headless` to dump layout JSON and screenshot |
@@ -39,7 +39,7 @@ for f in *.mjs drivers/*.mjs diff/*.mjs report/*.mjs _runner.js; do node --check
 
 ## Conventions
 
-- **Adding a case:** place a minimal, focused, UA-neutral `index.html` (no script, no UA sniffing, no Chromium UA stylesheet reliance) and a `bro.json` beside it under `cases/<category>/<case>/`. Drop a sibling `paint-order.fail` file only when manually flagging a known stacking/compositing failure.
+- **Adding a case:** place a minimal, focused, UA-neutral `index.html` (no script except `<canvas>` drawing cases, no UA sniffing, no Chromium UA stylesheet reliance) and a `bro.json` beside it under `cases/<category>/<case>/`. Drop a sibling `paint-order.fail` file only when manually flagging a known stacking/compositing failure.
 - **Fix layout/paint bugs in `../bro` or `../htmlayout`**, never by weakening tolerances or altering cases to hide mismatches.
 - **Keep files strictly under 1,000 lines.** Use ES modules (`"type": "module"`).
 - Do not edit the archived root snapshot (`index.html`, `manifest.json`, `windows/`, `linux/`, `macos/`) by hand; `gh-pages` is updated via `publish.mjs`.

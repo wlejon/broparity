@@ -3,75 +3,63 @@
 [![CI](https://github.com/wlejon/broparity/actions/workflows/ci.yml/badge.svg)](https://github.com/wlejon/broparity/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Side-by-side parity comparison for the [bro](https://github.com/wlejon/bro)
-engine vs Chromium. Each case is a small, UA-neutral HTML page. Both engines
-render it; we compare pixels and a structural layout dump. The latest reports
-are published at <https://wlejon.github.io/broparity/>.
+Side-by-side HTML/CSS parity comparison between [bro](https://github.com/wlejon/bro) ([htmlayout](https://github.com/wlejon/htmlayout)) and Chromium across 328 UA-neutral cases in 37 categories. Both engines render each case; the harness compares cropped screenshots and structural layout dumps. Latest reports: <https://wlejon.github.io/broparity/>.
 
-It is the HTML/CSS conformance oracle for bro and its layout engine,
-[htmlayout](https://github.com/wlejon/htmlayout): around 330 cases in 37
-categories, from box model, floats, flex, grid, tables and text through SVG,
-canvas text metrics, RTL and whole-page layouts (dashboards, pricing pages,
-game UI). Where it sits among the other repos is in the
-[ecosystem index](https://github.com/wlejon/bro/blob/main/docs/ecosystem.md).
+See the [ecosystem index](https://github.com/wlejon/bro/blob/main/docs/ecosystem.md) for how `broparity` fits with the other repos.
 
 ## Requirements
 
-- Node.js (ES modules; any current LTS) and npm.
-- Chromium through Playwright (`npx playwright install chromium`).
-- A built `bro-headless`. By default the driver looks for a bro checkout beside
-  this one (`../bro/build/Release/bro-headless.exe` on Windows,
-  `../bro/build-release/bro-headless` elsewhere); set `BRO_HEADLESS=<path>` to
-  point it anywhere else. bro-headless renders on the GPU (Vulkan), so the
-  machine needs a Vulkan driver.
+- Node.js (current LTS, ES modules) and npm
+- Playwright Chromium (`npx playwright install chromium`)
+- Built `bro-headless` with a Vulkan driver (default path: `../bro/build/Release/bro-headless.exe` on Windows, `../bro/build-release/bro-headless` on Linux/macOS; override with `BRO_HEADLESS=<path>`)
 
-Runs on Windows, Linux and macOS. Results are per platform, since fonts, GPU
-drivers and OS text shaping all move pixels.
+Supported on Windows, Linux, and macOS. Results are tracked per platform because fonts, GPU drivers, and OS text shaping affect rendered pixels.
 
 ## Run
 
-```
+```bash
 npm install
 npx playwright install chromium
 node run.mjs --filter boxmodel
 ```
 
-`run.mjs` flags:
+`run.mjs` options (`npm run run -- ...`):
 
-- `--filter <substr>` — limit to cases whose `category/case` contains the substring
-- `--width <n>` `--height <n>` — viewport (default 800x600)
-- `--geom-epsilon <px>` — rect tolerance (default 1)
-- `--style-epsilon <n>` — tolerance for single-number style values (default 0.5)
+| Flag | Default | Description |
+|---|---|---|
+| `--filter <substr>` | *(all)* | Run only cases whose `category/case` contains `<substr>` |
+| `--width <n>` | `800` | Viewport width in px |
+| `--height <n>` | `600` | Viewport height in px |
+| `--geom-epsilon <px>` | `1` | Max rect delta (`dx`, `dy`, `dw`, `dh`) tolerated |
+| `--style-epsilon <n>` | `0.5` | Tolerance for single-number style values (`px` or `%`) |
 
-Output lands in `out/<run-id>/`. Open `out/<run-id>/index.html` for the report.
-`node scan-diffs.mjs [substr]` prints the mismatching entries of the newest run
-of each case, for working through failures from the terminal.
+Output goes to `out/<run-id>/` (open `out/<run-id>/index.html` for the full report or `out/<run-id>/<category>/index.html` per category). Run `node scan-diffs.mjs [substr]` to print mismatching entries from the newest run of each case in the terminal.
 
 ## Adding a case
 
-Make `cases/<category>/<case>/index.html` (no script (except `<canvas>` drawing
-cases), no UA sniffing, nothing that depends on Chromium's UA stylesheet) and a
-`bro.json` beside it, copied from a neighbouring case. Keep the page small and
-aimed at one behaviour, so a mismatch points at one thing.
+Create `cases/<category>/<case>/index.html` and copy `bro.json` from a neighboring case:
+
+- Keep pages small and focused on one behavior.
+- No scripts (except `<canvas>` drawing cases), no UA sniffing, and no reliance on Chromium's UA stylesheet.
+- To manually flag a known stacking/compositing failure (`paintOk = 0`), add an empty sibling file `paint-order.fail`.
 
 ## Layout
 
-```
-cases/<category>/<case>/index.html       # the test page (no JS (except <canvas> drawing cases), no UA sniffing)
-cases/<category>/<case>/bro.json         # bro app manifest
-drivers/bro.mjs                          # bro-headless driver
-drivers/chromium.mjs                     # Playwright Chromium driver
-diff/crop.mjs                            # content-bounds cropping
-diff/pixels.mjs                          # pixelmatch wrapper -> diff.png + ratio
-diff/layout.mjs                          # path-aligned rect + style diff
-report/render.mjs                        # HTML report
-scoring.mjs                              # per-case, per-category, and overall scoring
-system-info.mjs                          # OS / CPU / GPU metadata collector
-run.mjs                                  # orchestrator
-scan-diffs.mjs                           # terminal diff summary for the newest run
-publish.mjs                              # gh-pages publisher
-_runner.js                               # script template that runs INSIDE bro-headless
-```
+| Path | Role |
+|---|---|
+| `cases/<category>/<case>/` | Test page (`index.html`), `bro.json`, optional `paint-order.fail` |
+| `drivers/bro.mjs` | Runs `bro-headless` with a per-case materialized `_runner.local.js` |
+| `drivers/chromium.mjs` | Runs Playwright Chromium against the same page |
+| `_runner.js` | Script template executed inside `bro-headless` |
+| `diff/crop.mjs` | Crops both screenshots to the union element bounding box (+4px padding) |
+| `diff/pixels.mjs` | `pixelmatch` wrapper producing `diff.png` and `mismatchRatio` |
+| `diff/layout.mjs` | Path-aligned rect and computed-style diff |
+| `scoring.mjs` | Per-case, per-category, and overall scoring |
+| `report/render.mjs` | Generates `out/<run-id>/index.html` and per-category HTML reports |
+| `system-info.mjs` | Collects OS, CPU, and GPU metadata for `summary.json` |
+| `run.mjs` | Main orchestrator |
+| `scan-diffs.mjs` | Terminal diff summary for the newest run of each case |
+| `publish.mjs` | Publishes a platform report to `gh-pages` |
 
 ## Layout dump schema
 
@@ -105,94 +93,58 @@ Both drivers emit JSON of this shape:
 }
 ```
 
-Curated style props (kept tight on purpose): `display`, `position`, `width`, `height`,
-`margin-{top,right,bottom,left}`, `padding-{top,right,bottom,left}`,
-`border-{top,right,bottom,left}-width`, `font-size`, `line-height`, `color`,
-`background-color`, `box-sizing`. Colors normalize to `rgb(r,g,b)`/`rgba(r,g,b,a)`;
-numeric values normalize to 3 decimal places.
+Tracked style properties: `display`, `position`, `width`, `height`, `margin-{top,right,bottom,left}`, `padding-{top,right,bottom,left}`, `border-{top,right,bottom,left}-width`, `font-size`, `line-height`, `color`, `background-color`, `box-sizing`. Colors normalize to `rgb(r,g,b)` / `rgba(r,g,b,a)`; numeric values round to 3 decimal places.
 
 ## Diff semantics
 
-- **Pixels**: `pixelmatch` with threshold 0.1. Output is `diff.png` + `mismatchRatio = mismatched / totalPixels`.
-- **Layout**: align elements by `path`. For each, compute `rectDelta` and a
-  per-property `styleDeltas` map. Default geometric tolerance ε=1px (so subpixel
-  font hinting differences don't dominate). Style values are exact-match after
-  normalization, except that two single numbers (with the same optional `px`/`%`
-  unit) match within the style ε, 0.5 by default, so fractional widths that
-  round to the same pixel are not flagged.
+- **Pixels**: `diff/crop.mjs` crops both screenshots to the union content bounding box (+4px padding) so blank margins do not dilute mismatch ratios. `diff/pixels.mjs` runs `pixelmatch` (`threshold: 0.1`) to produce `diff.png` and `mismatchRatio = mismatched / totalPixels`.
+- **Layout**: `diff/layout.mjs` aligns elements by `path`, computing `rectDelta` (`dx`, `dy`, `dw`, `dh`, default tolerance `1px`) and `styleDeltas`. Style values require exact match after normalization, except single numbers with matching optional `px`/`%` units match within `styleEpsilon` (default `0.5`).
 
 ## Scoring
 
-Each case gets two scores in `[0..1]`:
+Each case gets two scores in `[0..1]` (implemented in [`scoring.mjs`](scoring.mjs)):
 
-- **Layout-conformance**:
-  `layoutScore = 0.5·rectFrac + 0.4·styleFrac + 0.1·paintOk`
-  where `rectFrac = 1 − rectMismatches / totalElements`,
-  `styleFrac = 1 − styleMismatches / totalElements`, and `paintOk` is 1 unless
-  the case is manually flagged as a paint-order failure (drop a sibling file
-  `paint-order.fail` next to `index.html` to set `paintOk = 0` — there's no
-  automated detector for stacking/compositing yet).
-  Geometry dominates because most app bugs surface as mis-positioned boxes;
-  style equality is a second-order check; paint-order keeps a small but real
-  weight so stacking bugs don't disappear from the score.
-- **Pixel-similarity**: `pixelScore = 1 − mismatchRatio`.
+- **Layout score**: `layoutScore = 0.5 * rectFrac + 0.4 * styleFrac + 0.1 * paintOk`
+  - `rectFrac = 1 - rectMismatches / totalElements`
+  - `styleFrac = 1 - styleMismatches / totalElements`
+  - `paintOk` is `1`, or `0` when a sibling `paint-order.fail` file is present (there is no automated stacking/compositing detector yet).
+- **Pixel score**: `pixelScore = 1 - mismatchRatio`
 
-Per-category aggregate is the arithmetic mean across cases (errored cases
-score 0). Overall is the mean across **categories** (equal weight, so a
-3-case category isn't drowned by a 12-case one). See [`scoring.mjs`](scoring.mjs).
+Aggregation:
 
-Per-category `out/<run>/<category>/index.html` files give the case-by-case
-view, and `out/<run>/index.html` is the all-cases report.
+- **Per-category**: arithmetic mean across cases (errored cases score `0`).
+- **Overall**: arithmetic mean across categories (equal weight per category so small categories are not drowned out by large ones).
 
 ## Publishing the report
 
-The site is published to GitHub Pages on the `gh-pages` branch and served at
-`https://wlejon.github.io/broparity/`. The bro project's site links here for
-parity status.
+Reports publish to the `gh-pages` branch at <https://wlejon.github.io/broparity/>:
 
-```
-node publish.mjs                                # publish most recent out/<run>/, auto-detect platform
+```bash
+node publish.mjs                                # publish newest out/<run>/, auto-detect platform
 node publish.mjs --platform windows             # force platform slug
 node publish.mjs --platform macos out/<run>/    # publish a specific run as macos
-node publish.mjs --dry-run                      # build the worktree but don't commit/push
+node publish.mjs --dry-run                      # build worktree without committing or pushing
 node publish.mjs --no-push                      # commit locally, skip push
 ```
 
-Each platform (`windows`, `macos`, `linux`) is tracked separately because
-fonts, GPU drivers, and OS text shaping all influence the rendered output. The
-published site looks like:
+Published site structure:
 
-```
-/index.html       landing — one card per platform with headline numbers
-/manifest.json    what's published per platform (machine-readable)
-/windows/         full per-platform report (index.html + tables/...)
-/macos/           added when you publish from a Mac
-/linux/           added when you publish from Linux
-```
+| Path | Contents |
+|---|---|
+| `/index.html` | Landing page regenerated from `manifest.json` on each publish |
+| `/manifest.json` | Per-platform metadata and headline scores |
+| `/.nojekyll` | Disables Jekyll processing on GitHub Pages |
+| `/windows/`, `/macos/`, `/linux/` | Per-platform reports (`index.html`, `summary.json`, category subdirs) |
 
-The landing page is regenerated from `manifest.json` on every publish, so each
-publish only updates one platform's subtree plus the landing summary. The
-`gh-pages` branch is created as an orphan on first publish if it doesn't
-already exist.
+Each run writes `summary.json` alongside `index.html` with overall scores and host metadata (OS, CPU, GPU). `publish.mjs` reads `summary.json` to update `manifest.json` and regenerate `/index.html`, creating `gh-pages` as an orphan branch on first publish if needed.
 
-Each run writes a `summary.json` next to its `index.html` containing the
-overall scores plus the host system info (OS, CPU, GPU). That file is what the
-publisher reads to populate the landing page.
+## Notes and caveats
 
-## Notes / known caveats
-
-- `bro-headless` renders on Vulkan (GPU or Lavapipe) by default; we use the default GPU path.
-- The bro driver materializes a per-case `_runner.local.js` next to the output with
-  output paths baked in so cases run without needing `--grant env`.
-- `index.html`, `manifest.json` and `windows/`, `linux/`, `macos/` at the root of
-  `main` are a committed copy of the published site from an earlier publish;
-  `gh-pages` is the live one.
-- CI does not run the comparison: a run needs a GPU and a built bro, so it
-  happens on the machines that have them. CI checks the harness instead: the
-  locked dependencies install, every script parses, and every case has its
-  `index.html` and a valid `bro.json`.
+- `bro-headless` uses the default Vulkan path (GPU or Lavapipe).
+- `drivers/bro.mjs` writes a per-case `_runner.local.js` with baked output paths so cases run without `--grant env`.
+- Root `index.html`, `manifest.json`, `windows/`, `linux/`, and `macos/` on `main` are an archived snapshot; `gh-pages` is the live site.
+- CI (`.github/workflows/ci.yml`) does not execute parity runs (hosted runners lack a GPU and built `bro-headless`). It verifies `npm ci`, `node --check` on all scripts, and that every `cases/*/*/` contains `index.html` and valid `bro.json`.
 
 ## License
 
-[MIT](LICENSE). `Bungee-Regular.ttf`, used by some font cases, is under the
-SIL Open Font License.
+[MIT](LICENSE). `Bungee-Regular.ttf`, used by some font cases, is under the SIL Open Font License.

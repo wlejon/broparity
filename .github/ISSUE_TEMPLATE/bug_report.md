@@ -8,7 +8,7 @@ labels: bug
 and the case, if it is about one.
 
 **What happened** (the error output, or what the report shows that it should
-not — paste it):
+not; paste it):
 
 ```
 ```
